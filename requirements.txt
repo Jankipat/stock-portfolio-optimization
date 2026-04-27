@@ -1,0 +1,9 @@
+pandas>=2.0
+numpy>=1.24
+scipy>=1.11
+matplotlib>=3.7
+seaborn>=0.13
+yfinance>=0.2.40
+nbformat>=5.9
+reportlab>=4.0
+jupyter>=1.0
